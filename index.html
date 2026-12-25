@@ -1,1 +1,23 @@
-Mon site fonctionne
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Démo de connexion</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Démo de connexion</h1>
+    <p>Compte fictif : Alex</p>
+    <button type="button" id="essayer">Simuler la connexion</button>
+    <p id="message" role="status"></p>
+  </main>
+  <script>
+    document.getElementById("essayer").addEventListener("click", () => {
+      document.getElementById("message").textContent =
+        "Bienvenue Alex ! La simulation a réussi.";
+    });
+  </script>
+</body>
+</html>
